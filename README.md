@@ -1,3 +1,5 @@
+
+
 # :heart: Useful Flutter Plugins :heart:
 A curated list of useful Flutter plugins. :smiley:
 Plugin list is updated regularly. :blush:
@@ -281,7 +283,3 @@ https://pub.dev/packages/pull_to_refresh
 https://pub.dev/packages/liquid_pull_to_refresh
 
 ## More...
-
-
-```
-
